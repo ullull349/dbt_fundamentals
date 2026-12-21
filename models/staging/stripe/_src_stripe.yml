@@ -1,0 +1,8 @@
+version: 2
+
+sources:
+  - name: stripe # best practice is to name source after the schema they map to
+    database: epna_poc # default is defined in profiles.yml (e.g. epna_poc_dbt_analytics)
+    schema: dbt_stripe # default = sources.name above (i.e. jaffle_shop).
+    tables:
+      - name: payments

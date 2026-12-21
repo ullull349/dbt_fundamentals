@@ -1,0 +1,8 @@
+models:
+  - name: stg_stripe__payments
+    description:  Staged payments data from our jaffle shop app. 
+    columns: 
+      - name: payment_id
+        description: payments model primary key
+      - name: payment_status
+        description: '{{doc("payment_status")}}'
